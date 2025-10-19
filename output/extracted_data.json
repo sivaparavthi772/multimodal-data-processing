@@ -1,0 +1,4 @@
+{
+    "sample.md": "<h1>Project Title</h1>\n<p><strong>Multimodal Data Processing System</strong></p>\n<ul>\n<li>Processes text, images, and audio</li>\n<li>Uses Gemini LLM</li>\n<li>Developed in Python</li>\n</ul>\n<h2>Purpose</h2>\n<p>To test markdown file extraction.</p>",
+    "sample.txt": "This is a simple text file.\n\nIt contains some sample content for testing the text extractor.\nThe project is related to processing multimodal files and answering questions using AI.\n"
+}

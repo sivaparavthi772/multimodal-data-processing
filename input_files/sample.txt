@@ -1,0 +1,4 @@
+This is a simple text file.
+
+It contains some sample content for testing the text extractor.
+The project is related to processing multimodal files and answering questions using AI.

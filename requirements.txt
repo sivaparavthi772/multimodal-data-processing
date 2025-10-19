@@ -1,0 +1,10 @@
+streamlit
+pytesseract
+Pillow
+whisper
+torch
+python-docx
+python-pptx
+PyMuPDF
+markdown
+google-generativeai
